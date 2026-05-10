@@ -1,30 +1,37 @@
-Personal Portfolio Website 🚀
-Web portofolio interaktif yang dibangun menggunakan React dan Vite untuk menampilkan proyek-proyek software engineering, technical skills, dan pengalaman kerja.
+# M. Ammar Ramadan Bachdar - Software Engineer Portfolio 🚀
 
-🛠️ Tech Stack
-Frontend: React.js, Tailwind CSS, Framer Motion (untuk animasi).
+Web portofolio interaktif yang dibangun menggunakan **React** dan **Vite** untuk menampilkan kapabilitas teknis di bidang *Backend Engineering*, *Mobile Development*, dan *Internet of Things* (IoT).
 
-Development: Vite.
+## 🛠️ Tech Stack
+* **Frontend:** React.js, Tailwind CSS, Framer Motion (Animations).
+* **Development:** Vite.
+* **Deployment:** Vercel.
+* **Assets:** Cloudinary & Firebase.
 
-Deployment: Vercel.
+## 🌟 Proyek Unggulan
+1.  **E-Commerce REST API & Mobile:** Backend FastAPI dengan integrasi Flutter & Cloudinary.
+2.  **PingFlow Notification Engine:** Sistem notifikasi asinkron menggunakan Celery dan Redis.
+3.  **Smart Pet Feeder (IoT):** Monitoring hardware ESP32 secara real-time via React & Firebase.
+4.  **FinTrack API:** RESTful API untuk manajemen keuangan dengan SQLAlchemy.
 
-🌟 Key Features
-Project Showcase: Daftar proyek unggulan seperti E-Commerce API, PingFlow, dan Smart Pet Feeder (IoT).
+## 🚀 Fitur Utama
+* **Showcase Project:** Integrasi langsung dengan repository GitHub masing-masing proyek.
+* **Integrated CV:** Download CV profesional dalam format PDF langsung dari dashboard.
+* **Clean Architecture:** Struktur kode yang modular dan mudah dikembangkan.
 
-Integrated CV: Akses langsung ke CV profesional dalam format PDF.
+## ⚙️ Cara Menjalankan Secara Lokal
+1.  **Clone repository:**
+    ```bash
+    git clone https://github.com/muhammarbachdar/web-porto.git
+    ```
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+3.  **Jalankan development server:**
+    ```bash
+    npm run dev
+    ```
 
-Responsive Design: Optimal untuk diakses melalui perangkat mobile maupun desktop.
-
-🚀 Quick Start
-Clone repository:
-
-Bash
-git clone https://github.com/muhammarbachdar/web-porto.git
-Install dependencies:
-
-Bash
-npm install
-Run development server:
-
-Bash
-npm run dev
+---
+*Created by [M. Ammar Ramadan Bachdar](https://linkedin.com/in/muhammarbchdr)*
