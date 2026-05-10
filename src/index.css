@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Custom scrollbar biar makin 'developer vibe' */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background-color: #09090b; /* zinc-950 */
+}
+::-webkit-scrollbar-thumb {
+  background-color: #27272a; /* zinc-800 */
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #3f3f46; /* zinc-700 */
+}
